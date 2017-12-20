@@ -34,7 +34,7 @@ For further information on the theory underpinning the computation of this confi
 An excerpt of the relevant code is given below.
 
     double precision = 1.e-4;  // Set precision for real constraints, required by Ibex
-    double alpha = 0.1;        // Set significance level (note that 1-significance=confidence level
+    double alpha = 0.1;        // Set significance level (note that 1-significance=confidence level)
 
     /**
      * Define decision variables representing observed realisations
