@@ -13,7 +13,7 @@ The library comprises the following packages
 
 The first package, `org.chocosolver.solver.constraints.nary`, comprises decompositions of the following global constraints: bincounts, contingency, deviation, matrix, and mean (see Rossi et al., "<a href="http://arxiv.org/abs/1708.01829">Declarative Statistics<a/>", 2017).
 
-The second package, building upon the previous global constraints, features decompositions of the following statistical constraints: $$\chi^2$$, Kolmogorov-Smirnov, Fisher Ratio, Student $$t$$, Hotelling $$t^2$$ (see Rossi et al., "<a href="http://arxiv.org/abs/1708.01829">Declarative Statistics<a/>", 2017).
+The second package, building upon the previous global constraints, features decompositions of the following statistical constraints: chi-square, Kolmogorov-Smirnov, Fisher Ratio, Student _t_, Hotelling _t_-square (see Rossi et al., "<a href="http://arxiv.org/abs/1708.01829">Declarative Statistics<a/>", 2017).
 
 A comprehensive set of examples is provided in package
 
