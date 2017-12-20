@@ -18,3 +18,5 @@ The second package, building upon the previous global constraints, features deco
 A comprehensive set of examples is provided in package
 
 - `org.chocosolver.samples.statistical`
+
+## the Student's _t_ test in Declarative Statistics
