@@ -19,4 +19,7 @@ A comprehensive set of examples is provided in package
 
 - `org.chocosolver.samples.statistical`
 
-## the Student's _t_ test in Declarative Statistics
+## Student's _t_ test in Declarative Statistics
+
+The complete code of this example is available in class [`TTest`](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/ttest/TTest.java).
+
