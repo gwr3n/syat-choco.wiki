@@ -1,1 +1,1 @@
-* [Student t test]
+* [Student t test](Student t test)
