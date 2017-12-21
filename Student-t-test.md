@@ -25,16 +25,13 @@ An excerpt of the relevant code is given below.
      */
     double alpha = 0.1;        
 
-    /**
-     * Define decision variables representing observed realisations
-     */
-    int populationSize = data.length;
-    IntVar[] population = new IntVar[populationSize];
-    for(int i = 0; i < populationSize; i++)
-      population[i] = VariableFactory.bounded("sample "+i, 
-                                              data[i], 
-                                              data[i], 
-                                              solver); 
+     /**
+      * Define decision variables representing observed realisations
+      */
+     population = IntStream.iterate(0, i -> i + 1)
+                           .limit(data.length)
+                           .mapToObj(i -> VariableFactory.bounded("sample "+i, data[i], data[i], solver))
+                           .toArray(IntVar[]::new);
     
     /**
      * Define decision variable representing mean values that 
@@ -46,7 +43,7 @@ An excerpt of the relevant code is given below.
      * RealVar representing feasible values of Student's t 
      * statistics at prescribed confidence level
      */    
-    StudentDist tDist = new StudentDist(populationSize - 1);    
+    StudentDist tDist = new StudentDist(data.length - 1);    
     RealVar t = VariableFactory.real("tStatistic", 
                                      tDist.inverseF(alpha/2), 
                                      tDist.inverseF(1-alpha/2), 
