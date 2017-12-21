@@ -3,7 +3,10 @@
 The complete code of this example is available in class [`TTest`](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/ttest/TTest.java).
 
 Consider the classical statistical problem in which we are given a set of observations
-
+     
+    /**
+    * Input data. These have been generated from a Poisson with mean 10.
+    */
     int[] data = {8, 14, 6, 12, 12, 9, 10, 9, 10, 5};
 
 for instance repeated measurements of the weight of an object subject to measurement errors - and our aim is to compute the confidence interval for the object weight.
