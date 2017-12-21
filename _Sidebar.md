@@ -1,5 +1,5 @@
 [Home](Home)
 
-Statistical constraints:
+Statistical constraints
 
 * [Student t test](Student-t-test)
