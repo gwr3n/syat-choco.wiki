@@ -101,7 +101,7 @@ Consider two independent and identically distributed samples obtained from two p
      * RealVar representing feasible values of Student's t 
      * statistics at prescribed confidence level
      */ 
-    StudentDist tDist = new StudentDist(populationX + populationY - 2);
+    StudentDist tDist = new StudentDist(dataX.length + dataY.length - 2);
     RealVar t = VariableFactory.real("tStatistic", 
                                      tDist.inverseF(alpha/2), 
                                      tDist.inverseF(1-alpha/2), 
