@@ -84,15 +84,22 @@ Consider two independent and identically distributed samples obtained from two p
     int populationXSize = dataX.length;
     populationX = new IntVar[populationXSize];
     for(int i = 0; i < populationXSize; i++)
-      populationX[i] = VariableFactory.bounded("sample "+i, dataX[i], dataX[i], solver);
+      populationX[i] = VariableFactory.bounded("sample "+i, 
+                                               dataX[i], 
+                                               dataX[i], 
+                                               solver);
 
     int populationYSize = dataY.length;
     populationY = new IntVar[populationYSize];
     for(int i = 0; i < populationYSize; i++)
-      populationY[i] = VariableFactory.bounded("sample "+i, dataY[i], dataY[i], solver);
+      populationY[i] = VariableFactory.bounded("sample "+i, 
+                                               dataY[i], 
+                                               dataY[i], 
+                                               solver);
         
     /**
-     * RealVar representing feasible values of Student's t statistics at prescribed confidence level
+     * RealVar representing feasible values of Student's t 
+     * statistics at prescribed confidence level
      */ 
     StudentDist tDist = new StudentDist(populationXSize + populationYSize - 2);
     RealVar t = VariableFactory.real("tStatistic", 
@@ -104,6 +111,10 @@ Consider two independent and identically distributed samples obtained from two p
     /**
      * Student's t statistical constraint
      */
-    tStatistic.decompose("tStatistic_cons", populationX, populationY, t, precision);
+    tStatistic.decompose("tStatistic_cons", 
+                         populationX, 
+                         populationY, 
+                         t, 
+                         precision);
 
 This problem does not admit any feasible assignment, since the samples have been obtained from different populations: two Poisson stochastic processes with rates 7 and 10, respectively.
