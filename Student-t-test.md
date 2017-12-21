@@ -12,8 +12,15 @@ For further information on the theory underpinning the computation of this confi
 
 An excerpt of the relevant code is given below.
 
-    double precision = 1.e-4;  // Set precision for real constraints, required by Ibex
-    double alpha = 0.1;        // Set significance level (note that 1-significance=confidence level)
+    /**
+     * Set precision for real constraints, required by Ibex
+     */
+    double precision = 1.e-4;  
+
+    /**
+     * Set significance level (note that 1-significance=confidence level)
+     */
+    double alpha = 0.1;        
 
     /**
      * Define decision variables representing observed realisations
@@ -21,23 +28,36 @@ An excerpt of the relevant code is given below.
     int populationSize = data.length;
     IntVar[] population = new IntVar[populationSize];
     for(int i = 0; i < populationSize; i++)
-      population[i] = VariableFactory.bounded("sample "+i, data[i], data[i], solver); 
+      population[i] = VariableFactory.bounded("sample "+i, 
+                                              data[i], 
+                                              data[i], 
+                                              solver); 
     
     /**
-     * Define decision variable representing mean values that are compatible (at prescribed confidence level) with realisations
+     * Define decision variable representing mean values that 
+     * are compatible (at prescribed confidence level) with realisations
      */
     public IntVar mean = VariableFactory.bounded("mean", 0, 20, solver); 
     
     /**
-     * RealVar representing feasible values of Student's t statistics at prescribed confidence level
+     * RealVar representing feasible values of Student's t 
+     * statistics at prescribed confidence level
      */    
     StudentDist tDist = new StudentDist(populationSize - 1);    
-    RealVar t = VariableFactory.real("tStatistic", tDist.inverseF(alpha/2), tDist.inverseF(1-alpha/2), precision, solver); 
+    RealVar t = VariableFactory.real("tStatistic", 
+                                     tDist.inverseF(alpha/2), 
+                                     tDist.inverseF(1-alpha/2), 
+                                     precision, 
+                                     solver); 
     
     /**
      * Student's t statistical constraint
      */
-    tStatistic.decompose("tStatistic_cons", population, VariableFactory.real(mean, precision), t, precision);  
+    tStatistic.decompose("tStatistic_cons", 
+                         population, 
+                         VariableFactory.real(mean, precision), 
+                         t, 
+                         precision);  
 
 If we compute all solutions to this problem we find that feasible values of `mean` are `8, 9, 10, 11`. This is in line with standard results that can be obtained from off-the-shelf statistical packages.
 
