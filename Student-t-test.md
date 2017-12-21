@@ -30,7 +30,10 @@ An excerpt of the relevant code is given below.
       */
      population = IntStream.iterate(0, i -> i + 1)
                            .limit(data.length)
-                           .mapToObj(i -> VariableFactory.bounded("sample "+i, data[i], data[i], solver))
+                           .mapToObj(i -> VariableFactory.bounded("sample "+i, 
+                                                                  data[i], 
+                                                                  data[i], 
+                                                                  solver))
                            .toArray(IntVar[]::new);
     
     /**
