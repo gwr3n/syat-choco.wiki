@@ -2,7 +2,7 @@
 
 Statistical constraints
 
-* [Student t test](Student-t-test)
+* [Student t](Student-t-test)
 * chi-square
 * Kolmogorov-Smirnov
 * Fisher Ratio
