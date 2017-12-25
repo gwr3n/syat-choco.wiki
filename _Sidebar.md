@@ -1,5 +1,12 @@
 [Home](Home)
 
+Global constraints
+* bincounts
+* contingency
+* deviation
+* matrix
+* mean
+
 Statistical constraints
 
 * [Student t](Student-t-test)
