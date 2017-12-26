@@ -1,6 +1,6 @@
 Welcome to the syat-choco wiki!
 
-syat-choco is a suite of declarative modelling tools for statistical analysis.
+**syāt** is a suite of declarative modelling tools for statistical analysis.
 
 ## Prerequisites
 
