@@ -2,6 +2,8 @@ Welcome to the syat-choco wiki!
 
 **syāt** is a suite of declarative modelling tools for statistical analysis.
 
+![Declarative Statistics](https://gwr3n.github.io/syat-choco/img/wordcloud.png)
+
 ## Prerequisites
 
 The library is based on [Choco 3.3.3](http://www.choco-solver.org/) and [Ibex 2.3.1](http://www.ibex-lib.org) please refer to the respective websites for installation instructions.
