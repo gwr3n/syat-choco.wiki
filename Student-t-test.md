@@ -10,7 +10,7 @@ Furthermore, let
 
 t_test(x,y,t) holds iff t is equal to the t statistic associated with the null hypothesis 'the random variables that generated x[1..n] and y[1..n] feature the same mean'.
 
-## Student's _t_ test in Declarative Statistics
+## One-sample Student's _t_ test
 
 The complete code of this example is available in class [`TTest`](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/ttest/TTest.java).
 
@@ -78,7 +78,7 @@ If we compute all solutions to this problem we find that feasible values of `mea
 
 NOTE: To run this example one must call java with the option `-Djava.library.path=[...]/path/to/Ibex/lib`, moreover Ibex must be correctly compiled and installed in folder `/path/to/Ibex/lib`. For further information please refer to [Choco 3.3.3](http://www.choco-solver.org/) and [Ibex 2.3.1](http://www.ibex-lib.org).
 
-## Independent two-sample Student's _t_ test in Declarative Statistics
+## Independent two-sample Student's _t_ test
 
 The complete code of this example is available in class [`TwoSampleTTest`](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/ttest/TwoSampleTTest.java).
 
