@@ -1,7 +1,7 @@
 [Home](Home)
 
 Global constraints
-* [bincounts](BIN_COUNTS)
+* [bin counts](BIN_COUNTS)
 * contingency
 * deviation
 * matrix
