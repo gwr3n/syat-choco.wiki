@@ -2,7 +2,7 @@ Welcome to the syat-choco wiki!
 
 **syāt** is a suite of declarative modelling tools for statistical analysis.
 
-![Declarative Statistics](https://gwr3n.github.io/syat-choco/img/wordle.png){:width="150px"}
+![Declarative Statistics](https://gwr3n.github.io/syat-choco/img/wordle.png)
 
 ## Structure of the library
 
