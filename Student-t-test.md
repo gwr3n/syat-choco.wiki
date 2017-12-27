@@ -3,12 +3,12 @@ Let
 * m be a decision variable
 * t be a decision variable
 
-t_test(x,m,t) holds iff t is equal to the t statistics associated with the null hypothesis 'the mean of the random variable that generated x[1..n] is m'.
+t_test(x,m,t) holds iff t is equal to the t statistic associated with the null hypothesis 'the mean of the random variable that generated x[1..n] is m'.
 
 Furthermore, let
 * y[1..n] be decision variables
 
-t_test(x,y,t) holds iff t is equal to the t statistics associated with the null hypothesis 'the random variables that generated x[1..n] and y[1..n] feature the same mean'.
+t_test(x,y,t) holds iff t is equal to the t statistic associated with the null hypothesis 'the random variables that generated x[1..n] and y[1..n] feature the same mean'.
 
 ## Student's _t_ test in Declarative Statistics
 
