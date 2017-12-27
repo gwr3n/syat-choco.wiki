@@ -1,5 +1,3 @@
-## BIN_COUNTS
-
 Let 
 * x[1..n] be decision variables
 * c[1..m] be decision variables
