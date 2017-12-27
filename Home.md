@@ -4,6 +4,10 @@ Welcome to the syat-choco wiki!
 
 ![Declarative Statistics](https://gwr3n.github.io/syat-choco/img/syat-choco-small.png)
 
+## Prerequisites
+
+The library is based on [Choco 3.3.3](http://www.choco-solver.org/) and [Ibex 2.3.1](http://www.ibex-lib.org) please refer to the respective websites for installation instructions.
+
 ## Structure of the library
 
 The library comprises the following packages
@@ -18,7 +22,3 @@ The second package, `org.chocosolver.solver.constraints.statistical`, building u
 A comprehensive set of examples is provided in package
 
 - `org.chocosolver.samples.statistical`
-
-## Prerequisites
-
-The library is based on [Choco 3.3.3](http://www.choco-solver.org/) and [Ibex 2.3.1](http://www.ibex-lib.org) please refer to the respective websites for installation instructions.
