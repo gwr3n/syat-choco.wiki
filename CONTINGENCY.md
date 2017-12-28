@@ -1,3 +1,5 @@
+This constraint captures a [contingency table](https://en.wikipedia.org/wiki/Contingency_table).
+
 Let 
 * b[1..q+1] be scalar values
 * d[1..p+1] be scalar values
