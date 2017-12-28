@@ -7,7 +7,7 @@ Global constraints
 * [mean](MEAN)
 * [variance](VARIANCE)
 * [standard deviation](STANDARD_DEVIATION)
-* standard error
+* [standard error](STANDARD_ERROR)
 * pooled variance & pooled standard deviation
 * covariance
 
