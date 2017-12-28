@@ -13,10 +13,10 @@ Global constraints
 
 Statistical constraints
 * [Student t](Student-t-test)
-* [Chi-square](Chi-square-statistic)
-* Kolmogorov-Smirnov
-* Fisher Ratio
-* Hotelling t-square
+* [Chi square](Chi-square-statistic)
+* [Kolmogorov-Smirnov](Kolmogorov-Smirnov)
+* [Fisher Ratio](Fisher-Ratio)
+* [Hotelling t square](Hotelling-t-square)
 
 Use cases
 * Linear regression
