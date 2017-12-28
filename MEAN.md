@@ -1,5 +1,5 @@
 Let
-* x[1..n] be n decision variables representing observations
+* x[1..n] be decision variables representing observations
 * m be a (real valued) decision variable 
 
 MEAN(x,m) holds iff m is the mean of x[1..n].
