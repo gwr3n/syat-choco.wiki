@@ -2,7 +2,7 @@ The one-sample [Kolmogorov-Smirnov](https://en.wikipedia.org/wiki/Kolmogorov%E2%
 
 Let 
 * x[1..n] be decision variables representing random variates
-* d be target [Distribution](https://www.iro.umontreal.ca/~simul/ssj-2/doc/html/umontreal/iro/lecuyer/probdist/Distribution.html) or a parameterised distribution ([DistributionVar](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/solver/constraints/statistical/kolmogorovsmirnov/distributions/DistributionVar.java))
+* d be target [Distribution](https://www.iro.umontreal.ca/~simul/ssj-2/doc/html/umontreal/iro/lecuyer/probdist/Distribution.html) or a [parameterised distribution](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/solver/constraints/statistical/kolmogorovsmirnov/distributions)
 * op be an arithmetical operator ("=","!=","<" etc; see `org.chocosolver.solver.constraints.Operator`)
 * 𝛼 be the confidence level
 
