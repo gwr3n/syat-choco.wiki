@@ -19,13 +19,13 @@ The library comprises the following packages
 
 The first package, `org.chocosolver.solver.constraints.nary`, comprises decompositions of the following global constraints: 
 [bincounts](BIN_COUNTS),
-[contingency](CONTINGENCY)
-[matrix](MATRIX)
-[mean](MEAN)
-standard deviation
-pooled standard deviation
-standard error
-variance
+[contingency](CONTINGENCY),
+[matrix](MATRIX),
+[mean](MEAN),
+standard deviation,
+pooled standard deviation,
+standard error,
+variance and
 pooled variance
 (see Rossi et al., "<a href="http://arxiv.org/abs/1708.01829">Declarative Statistics<a/>", 2017).
 
