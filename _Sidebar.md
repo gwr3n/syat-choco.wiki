@@ -3,7 +3,11 @@
 Global constraints
 * [bin counts](BIN_COUNTS)
 * [contingency](CONTINGENCY)
-* deviation
+* standard deviation
+* pooled standard deviation
+* standard error
+* variance
+* pooled variance
 * matrix
 * mean
 
