@@ -2,7 +2,6 @@ The Chi square statistical constraint captures [Pearson’s chi square statistic
 
 Let 
 * x[1..n] be decision variables representing random variates
-* c[1..m] be a decision variables representing bin counts
 * t[1..m] be a decision variable representing teoretical reference counts
 * b[1..m+1] be scalar values
 * s be chi square statistic
