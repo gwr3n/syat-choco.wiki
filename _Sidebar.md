@@ -15,7 +15,7 @@ Statistical constraints
 * [Student t](Student-t-test)
 * [Chi square](Chi-square-statistic)
 * [Kolmogorov-Smirnov](Kolmogorov-Smirnov)
-* [Fisher Ratio](Fisher-Ratio)
+* [Fisher's Ratio](Fisher-Ratio)
 * [Hotelling t square](Hotelling-t-square)
 
 Use cases
