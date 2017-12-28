@@ -30,6 +30,6 @@ and [covariance](COVARIANCE).
 
 The second package, `org.chocosolver.solver.constraints.statistical`, building upon the previous global constraints, features decompositions of the following statistical constraints: [Student t](Student-t-test), [chi square](Chi-square-statistic), [Kolmogorov-Smirnov](Kolmogorov-Smirnov), [Fisher Ratio](Fisher-Ratio), and [Hotelling t square](Hotelling-t-square).
 
-A comprehensive set of use cases is provided in package
+A comprehensive set of examples is provided in package
 
 - `org.chocosolver.samples.statistical`
