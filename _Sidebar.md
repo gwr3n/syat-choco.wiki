@@ -5,10 +5,11 @@ Global constraints
 * [contingency](CONTINGENCY)
 * [matrix](MATRIX)
 * [mean](MEAN)
-* variance
+* [variance](VARIANCE)
 * standard deviation
 * standard error
 * pooled variance & pooled standard deviation
+* covariance
 
 Statistical constraints
 * [Student t](Student-t-test)
