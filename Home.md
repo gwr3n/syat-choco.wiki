@@ -4,7 +4,7 @@ Welcome to the syat-choco wiki!
 
 ![Declarative Statistics](https://gwr3n.github.io/syat-choco/img/syat-choco-small.png)
 
-Global constraints and modeling tools covered in this wiki have been originally introduced in  Rossi et al., "<a href="http://arxiv.org/abs/1708.01829">Declarative Statistics<a/>", 2017.
+Global constraints and modeling tools covered in this wiki have been originally introduced in  Rossi et al., "[Declarative Statistics](http://arxiv.org/abs/1708.01829)", 2017.
 
 ## Prerequisites
 
