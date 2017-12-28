@@ -6,7 +6,7 @@ Global constraints
 * [matrix](MATRIX)
 * [mean](MEAN)
 * [variance](VARIANCE)
-* standard deviation
+* [standard deviation](STANDARD_DEVIATION)
 * standard error
 * pooled variance & pooled standard deviation
 * covariance
