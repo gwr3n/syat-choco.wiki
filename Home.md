@@ -4,6 +4,8 @@ Welcome to the syat-choco wiki!
 
 ![Declarative Statistics](https://gwr3n.github.io/syat-choco/img/syat-choco-small.png)
 
+Global constraints and modeling tools covered in this wiki have been originally introduced in R. Rossi et al., [Declarative Statistics](http://arxiv.org/abs/1708.01829), 2017.
+
 ## Prerequisites
 
 The library is based on [Choco 3.3.3](http://www.choco-solver.org/) and [Ibex 2.3.1](http://www.ibex-lib.org) please refer to the respective websites for installation instructions.
