@@ -13,7 +13,7 @@ Global constraints
 
 Statistical constraints
 * [Student t](Student-t-test)
-* Chi-square
+* [Chi-square](Chi-square-test)
 * Kolmogorov-Smirnov
 * Fisher Ratio
 * Hotelling t-square
