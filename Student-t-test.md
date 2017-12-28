@@ -10,6 +10,10 @@ Furthermore, let
 
 t_statistic(x,y,t) holds iff t is equal to the t statistic associated with the null hypothesis 'the random variables that generated x[1..n] and y[1..n] feature the same mean'.
 
+Class [tStatistic](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/solver/constraints/statistical/t/tStatistic.java) implements decompositions for the above constraints.
+
+Class [tStatisticTest](https://github.com/gwr3n/syat-choco/blob/master/src/test/java/org/chocosolver/solver/constraints/statistical/t/tStatisticTest.java) provides a test suite.
+
 ## One-sample Student's _t_ test
 
 The complete code of this example is available in class [`TTest`](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/ttest/TTest.java).
