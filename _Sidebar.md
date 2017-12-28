@@ -2,7 +2,7 @@
 
 Global constraints
 * [bin counts](BIN_COUNTS)
-* contingency
+* [contingency]
 * deviation
 * matrix
 * mean
