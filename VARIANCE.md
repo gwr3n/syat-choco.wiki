@@ -4,6 +4,6 @@ Let
 
 VARIANCE(x,m) holds iff m is the variance of x[1..n].
 
-Class [Mean](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/solver/constraints/nary/deviation/Variance.java) implements decompositions of VARIANCE.
+Class [Variance](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/solver/constraints/nary/deviation/Variance.java) implements decompositions of VARIANCE.
 
-Class [MeanTest](https://github.com/gwr3n/syat-choco/blob/master/src/test/java/org/chocosolver/solver/constraints/nary/deviation/VarianceTest.java) provides a test suite.
+Class [VarianceTest](https://github.com/gwr3n/syat-choco/blob/master/src/test/java/org/chocosolver/solver/constraints/nary/deviation/VarianceTest.java) provides a test suite.
