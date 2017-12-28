@@ -3,13 +3,13 @@
 Global constraints
 * [bin counts](BIN_COUNTS)
 * [contingency](CONTINGENCY)
+* matrix
+* mean
 * standard deviation
 * pooled standard deviation
 * standard error
 * variance
 * pooled variance
-* matrix
-* mean
 
 Statistical constraints
 * [Student t](Student-t-test)
