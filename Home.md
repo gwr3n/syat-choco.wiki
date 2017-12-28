@@ -22,11 +22,11 @@ The first package, `org.chocosolver.solver.constraints.nary`, comprises decompos
 [contingency](CONTINGENCY),
 [matrix](MATRIX),
 [mean](MEAN),
-variance,
-standard deviation,
-standard error,
-pooled variance & pooled standard deviation,
-and covariance.
+[variance](VARIANCE),
+[standard deviation](STANDARD_DEVIATION),
+[standard error](STANDARD_ERROR),
+[pooled variance & pooled standard deviation](POOLED_VARIANCE_STANDARD_DEVIATION),
+and [covariance](COVARIANCE).
 
 The second package, `org.chocosolver.solver.constraints.statistical`, building upon the previous global constraints, features decompositions of the following statistical constraints: [Student _t_](Student-t-test), chi-square, Kolmogorov-Smirnov, Fisher Ratio, and Hotelling _t_-square.
 
