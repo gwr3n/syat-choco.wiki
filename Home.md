@@ -17,7 +17,17 @@ The library comprises the following packages
 - `org.chocosolver.solver.constraints.nary`
 - `org.chocosolver.solver.constraints.statistical`
 
-The first package, `org.chocosolver.solver.constraints.nary`, comprises decompositions of the following global constraints: [bincounts](BIN_COUNTS), contingency, deviation, matrix, and mean (see Rossi et al., "<a href="http://arxiv.org/abs/1708.01829">Declarative Statistics<a/>", 2017).
+The first package, `org.chocosolver.solver.constraints.nary`, comprises decompositions of the following global constraints: 
+[bincounts](BIN_COUNTS),
+[contingency](CONTINGENCY)
+[matrix](MATRIX)
+[mean](MEAN)
+standard deviation
+pooled standard deviation
+standard error
+variance
+pooled variance
+(see Rossi et al., "<a href="http://arxiv.org/abs/1708.01829">Declarative Statistics<a/>", 2017).
 
 The second package, `org.chocosolver.solver.constraints.statistical`, building upon the previous global constraints, features decompositions of the following statistical constraints: [Student _t_](Student-t-test), chi-square, Kolmogorov-Smirnov, Fisher Ratio, Hotelling _t_-square (see Rossi et al., "<a href="http://arxiv.org/abs/1708.01829">Declarative Statistics<a/>", 2017).
 
