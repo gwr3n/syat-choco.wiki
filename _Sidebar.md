@@ -9,7 +9,7 @@ Global constraints
 * [standard deviation](STANDARD_DEVIATION)
 * [standard error](STANDARD_ERROR)
 * [pooled variance & pooled standard deviation](POOLED_VARIANCE_STANDARD_DEVIATION)
-* covariance
+* [covariance](COVARIANCE)
 
 Statistical constraints
 * [Student t](Student-t-test)
