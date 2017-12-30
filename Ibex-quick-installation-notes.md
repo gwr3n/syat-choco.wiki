@@ -6,8 +6,8 @@ Start a new bash shell and set environment variable `JAVA_HOME` as follows
 
 To install Ibex, copy archives `ibex-2.3.4.tgz` and `ibex-java-ibex2.3.tar.gz` to a local folder, e.g. `~/ibex`, then set current working directory to `~/ibex` and execute
 
-    tar xvfz ibex-2.3.4.tgz
-    tar xvfz ibex-java-ibex2.3.tar.gz --directory=ibex-2.3.4/plugins
+    tar xvfz [ibex-2.3.4.tgz](http://www.ibex-lib.org/sites/default/files/ibex-2.3.4.tgz)
+    tar xvfz [ibex-java-ibex2.3.tar.gz](http://www.ibex-lib.org/sites/default/files/ibex-java-ibex2.3.tar.gz) --directory=ibex-2.3.4/plugins
 
 Then, set current working directory to `~/ibex/ibex-2.3.4` and configure Ibex
 
