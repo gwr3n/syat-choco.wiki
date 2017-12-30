@@ -80,7 +80,7 @@ An excerpt of the relevant code is given below.
 
 If we compute all solutions to this problem we find that feasible values of `mean` are `8, 9, 10, 11`. This is in line with standard results that can be obtained from off-the-shelf statistical packages.
 
-NOTE: To run this example one must call java with the option `-Djava.library.path=[...]/path/to/Ibex/lib`, moreover Ibex must be correctly compiled and installed in folder `/path/to/Ibex/lib`. For further information please refer to [Choco 3.3.3](http://www.choco-solver.org/) and [Ibex 2.3.1](http://www.ibex-lib.org).
+NOTE: To run this example one must call java with the option `-Djava.library.path=[...]/path/to/Ibex/lib`, moreover Ibex must be correctly compiled and installed in folder `/path/to/Ibex/lib`. For further information please refer to [Choco 3.3.3](http://www.choco-solver.org/) and [Ibex 2.3.4](http://www.ibex-lib.org) or to our quick [Ibex installation notes](Ibex-quick-installation-notes) is you run MacOS.
 
 ## Independent two-sample Student's _t_ test
 
