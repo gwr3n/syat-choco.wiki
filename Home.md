@@ -10,6 +10,8 @@ Global constraints and modeling tools covered in this wiki have been originally 
 
 The library is based on [Choco 3.3.3](http://www.choco-solver.org/) and [Ibex 2.3.1](http://www.ibex-lib.org) please refer to the respective websites for installation instructions.
 
+Alternatively, see our quick [Ibex installation notes](Ibex quick installation notes) for MacOS.
+
 ## Structure of the library
 
 The library comprises the following packages
