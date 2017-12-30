@@ -24,4 +24,4 @@ Use cases
 * [ANOVA](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/means)
 * [Multinomial proportion confidence interval analysis](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/multinomial)
 * [Incomplete German Tank Problem](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/kolmogorovsmirnov/IncompleteGermanTankProblem.java)
-* [Inspection Scheduling](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/kolmogorovsmirnov/InspectionSchedulingSatisfaction.java)
+* [Inspection scheduling](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/kolmogorovsmirnov/InspectionSchedulingSatisfaction.java)
