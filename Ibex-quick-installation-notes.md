@@ -1,7 +1,4 @@
-These notes refer to a MacOS system; please refer to full installation instructions on
-
-* [http://www.ibex-lib.org/doc/java-install.htm](http://www.ibex-lib.org/doc/java-install.htm)
-* [http://www.ibex-lib.org/doc/install.htm](http://www.ibex-lib.org/doc/install.htm)
+These notes refer to a MacOS system; please refer to full installation instructions on [http://www.ibex-lib.org](http://www.ibex-lib.org).
 
 Start a new bash shell and set environment variable `JAVA_HOME` as follows
 
