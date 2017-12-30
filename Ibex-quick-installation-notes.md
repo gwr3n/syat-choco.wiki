@@ -30,6 +30,6 @@ To launch a java class that relies on Ibex, set VM arguments as follows
 
     java -Djava.library.path=~/ibex/ibex-2.3.4/lib/lib/ [...]
 
-alternatively, set environment variable:
+alternatively, set environment variable
 
     DYLD_LIBRARY_PATH=~/ibex/ibex-2.3.4/lib/lib/
