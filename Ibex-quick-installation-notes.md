@@ -19,12 +19,12 @@ Then, set current working directory to `~/ibex/ibex-2.3.4` and configure Ibex
 
 Finally, install Ibex (Ibex dynamic libraries will be created in folder `~/ibex/ibex-2.3.4/lib/lib`)
 
-./waf install --prefix=./lib
+    ./waf install --prefix=./lib
 
 If you want to uninstall Ibex, from working directory `~/ibex/ibex-2.3.4` run
 
-./waf uninstall
-./waf distclean
+    ./waf uninstall
+    ./waf distclean
 
 To launch a java class that relies on Ibex, set VM arguments as follows
 
