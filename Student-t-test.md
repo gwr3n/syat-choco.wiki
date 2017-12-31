@@ -16,7 +16,7 @@ Class [tStatisticTest](https://github.com/gwr3n/syat-choco/blob/master/src/test/
 
 ## One-sample Student's _t_ test
 
-The complete code of this example is available in class [`TTest`](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/ttest/TTest.java).
+The complete code of this example is available in class [`TTest`](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/t/TTest.java).
 
 Consider the classical statistical problem in which we are given a set of observations
      
@@ -84,7 +84,7 @@ NOTE: To run this example one must call java with the option `-Djava.library.pat
 
 ## Independent two-sample Student's _t_ test
 
-The complete code of this example is available in class [`TwoSampleTTest`](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/ttest/TwoSampleTTest.java).
+The complete code of this example is available in class [`TwoSampleTTest`](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/t/TwoSampleTTest.java).
 
 Consider two independent and identically distributed samples obtained from two populations. The independent samples t-test statistical constraint is used to determine if these two samples originate from populations that are significantly different from each other. This test is used only when it can be assumed that the two distributions have the same variance. 
 
