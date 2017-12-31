@@ -28,8 +28,10 @@ If you want to uninstall Ibex, from working directory `~/ibex/ibex-2.3.4` run
 
 To launch a java class that relies on Ibex, set VM arguments as follows
 
-    java -Djava.library.path=~/ibex/ibex-2.3.4/lib/lib/ [...]
+    java -Djava.library.path=/Users/[username]/ibex/ibex-2.3.4/lib/lib/ [...]
 
 alternatively, set environment variable
 
-    DYLD_LIBRARY_PATH=~/ibex/ibex-2.3.4/lib/lib/
+    DYLD_LIBRARY_PATH=/Users/[username]/ibex/ibex-2.3.4/lib/lib/
+
+In either case, you must use an __absolute path__.
