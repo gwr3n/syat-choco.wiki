@@ -17,7 +17,7 @@ Then, set current working directory to `~/ibex/ibex-2.3.4` and configure Ibex
 
     ./waf configure --prefix=./lib --enable-shared --with-jni --with-java-package=org.chocosolver.solver.constraints.real
 
-Finally, install Ibex (ibex dynamic libraries will be created in folder `~/ibex/ibex-2.3.4/lib/lib`)
+Finally, install Ibex (Ibex dynamic libraries will be created in folder `~/ibex/ibex-2.3.4/lib/lib`)
 
 ./waf install --prefix=./lib
 
