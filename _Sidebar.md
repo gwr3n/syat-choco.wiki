@@ -19,9 +19,10 @@ Statistical constraints
 * [Hotelling t square](Hotelling-t-square)
 
 Use cases
-* [Linear model fitting](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/regression)
-* [Time series modeling](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/timeseries)
-* [ANOVA](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/means)
-* [Multinomial proportion confidence interval analysis](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/multinomial)
+* [Linear model fitting](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/modelfit/linear)
+* [Time series modeling](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/modelfit/timeseries)
+* [ANOVA](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/anova)
+* [Multinormal mean vector confidence interval analysis](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/hotelling/multinormal)
+* [Multinomial proportion confidence interval analysis](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/hotelling/multinomial)
 * [Incomplete German Tank Problem](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/kolmogorovsmirnov/IncompleteGermanTankProblem.java)
 * [Inspection scheduling](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/kolmogorovsmirnov/InspectionSchedulingSatisfaction.java)
