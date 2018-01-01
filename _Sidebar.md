@@ -20,6 +20,7 @@ Statistical constraints
 
 Use cases
 * [Linear model fitting](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/modelfit/linear)
+* [Linear model fitting](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/modelfit/nonlinear)
 * [Time series modeling](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/modelfit/timeseries)
 * [ANOVA](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/anova)
 * [Multinormal mean vector confidence interval analysis](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/hotelling/multinormal)
