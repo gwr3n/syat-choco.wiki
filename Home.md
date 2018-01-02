@@ -8,7 +8,7 @@ Global constraints and modeling tools covered in this wiki have been originally 
 
 ## Prerequisites
 
-The library is based on [Choco 3.3.3](http://www.choco-solver.org/) and [Ibex 2.3.4](http://www.ibex-lib.org) please refer to the respective websites for installation instructions.
+The library ([javadoc](https://gwr3n.github.io/syat-choco/javadoc)) is based on [Choco 3.3.3](http://www.choco-solver.org/) and [Ibex 2.3.4](http://www.ibex-lib.org) please refer to the respective websites for installation instructions.
 
 Alternatively, see our quick [Ibex installation notes](Ibex-quick-installation-notes) for MacOS.
 
