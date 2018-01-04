@@ -63,7 +63,7 @@ Assuming now we aim to test the ANOVA null hypothesis: "all group means are equa
 
 The extended model does not admit a solution - i.e. the confidence region is empty - this is in line with our findings from the ANOVA table and analysis presented above.
 
-Assuming instead we aim to test the hypothesis "mean of group 2 is equal to mean of group 3", we simply post the second of the two constraints above. The resulting restricted set of solutions is shown below.
+Assuming instead we aim to test the hypothesis "mean of group 2 is equal to mean of group 3", we simply post the second of the two constraints above. The resulting restricted set of solutions is highlighted in the figure below.
 
 ![Restricted set of solutions to the model model to compare group means](https://gwr3n.github.io/syat-choco/img/hotelling_restricted_solution_set.jpeg)
 
