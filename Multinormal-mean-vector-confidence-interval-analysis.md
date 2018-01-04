@@ -47,7 +47,11 @@ The set of all solutions to the model presented above is shown below; the three 
 
 The code to obtain the set of all solutions is available in class [HotellingConfidenceRegion.java](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/hotelling/multinormal/HotellingConfidenceRegion.java). 
 
-Assuming now we aim to test the ANOVA null hypothesis: "all group means are equal", we simply need to post the additional constraints below
+Assuming now we aim to test the ANOVA null hypothesis: "all group means are equal", we simply need to extend the model as shown below
+
+![Declarative Statistics model to test the null hypothesis that all group means are equal](https://gwr3n.github.io/syat-choco/img/hotelling_restricted.jpeg)
+
+that is, we post the additional constraints below
 
     solver.post(new RealConstraint("mean equality ",
                                    "{0}={1}",
