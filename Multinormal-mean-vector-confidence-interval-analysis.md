@@ -51,7 +51,7 @@ Assuming now we aim to test the ANOVA null hypothesis: "all group means are equa
 
 ![Declarative Statistics model to test the null hypothesis that all group means are equal](https://gwr3n.github.io/syat-choco/img/hotelling_restricted.jpeg)
 
-that is, we post the additional constraints below
+that is, we post the additional constraints (3) below
 
     solver.post(new RealConstraint("mean equality ",
                                    "{0}={1}",
