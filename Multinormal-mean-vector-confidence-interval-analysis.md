@@ -66,3 +66,5 @@ The extended model does not admit a solution - i.e. the confidence region is emp
 Assuming instead we aim to test the hypothesis "mean of group 2 is equal to mean of group 3", we simply post the second of the two constraints above. The resulting restricted set of solutions is shown below.
 
 ![Restricted set of solutions to the model model to compare group means](https://gwr3n.github.io/syat-choco/img/hotelling_restricted_solution_set.jpeg)
+
+Since the sestricted set of solutions is not empty, the hypothesis cannot be rejected at the prescribed significance level.
