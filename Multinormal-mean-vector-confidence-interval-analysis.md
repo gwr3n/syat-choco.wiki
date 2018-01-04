@@ -1,3 +1,5 @@
+Consider the following dataset
+
 <table>
 <tr>
 <th>Group 1</th><th>Group 2</th><th>Group 3</th>
@@ -9,3 +11,6 @@
 <tr><td>3.05632</td><td>7.19737</td><td>8.50685</td></tr>
 <tr><td>5.54063</td><td>9.19586</td><td>9.22433</td></tr>
 </table>
+
+We are interested in determining confidence intervals for group means and, possibly, test hypotheses investigating relations among these mean values, e.g. "mean of group 1 is different than mean fo group 2."
+
