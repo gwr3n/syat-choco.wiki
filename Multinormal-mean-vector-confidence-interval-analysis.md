@@ -37,6 +37,32 @@ Testing specific hypotheses investigating relations among these mean values, e.g
 
 In Declarative Statistics, however, this analysis can be performed in a seamless way. Below we illustrate a Declarative Statistics model for comparing, as in ANOVA, means of different groups of observations.
 
-![Declarative Statistics model to compare group means](https://gwr3n.github.io/syat-choco/img/Hotelling.jpeg)
+![Declarative Statistics model to compare group means](https://gwr3n.github.io/syat-choco/img/hotelling.jpeg)
 
 This model is implemented in class [Hotelling.java](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/hotelling/multinormal/Hotelling.java)
+
+The set of all solutions to the model presented above is shown below; the three axes represent mean value for each group. This set of solution captures the confidence region for the group mean vector.
+
+![Set of all solutions to the model model to compare group means](https://gwr3n.github.io/syat-choco/img/hotelling_solution_set.jpeg)
+
+The code to obtain the set of all solutions is available in class [HotellingConfidenceRegion.java](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/hotelling/multinormal/HotellingConfidenceRegion.java). 
+
+Assuming now we aim to test the ANOVA null hypothesis: "all group means are equal", we simply need to post the additional constraints below
+
+    solver.post(new RealConstraint("mean equality ",
+                                   "{0}={1}",
+                                   Ibex.HC4_NEWTON, 
+                                   new RealVar[]{muVariable[0],muVariable[1]}
+                                  ));
+      
+    solver.post(new RealConstraint("mean equality ",
+                                   "{0}={1}",
+                                   Ibex.HC4_NEWTON, 
+                                   new RealVar[]{muVariable[1],muVariable[2]}
+                                  ));
+
+The extended model does not admit a solution - i.e. the confidence region is empty - this is in line with our findings from the ANOVA table and analysis presented above.
+
+Assuming instead we aim to test the hypothesis "mean of group 2 is equal to mean of group 3", we simply post the second of the two constraints above. The resulting restricted set of solutions is shown below.
+
+![Restricted set of solutions to the model model to compare group means](https://gwr3n.github.io/syat-choco/img/hotelling_restricted_solution_set.jpeg)
