@@ -17,7 +17,7 @@ We are interested in determining confidence intervals for group means and, possi
 A classical way to accomplish this task is to use ANOVA. An ANOVA table for the above datase is shown below.
 
 <table>
-<tr><td>ANOVA<td></tr>
+<tr><td>ANOVA</td></tr>
 <tr><th>DF</th><th>SumOfSq</th><th>MeanSq</th><th>F-Ratio</th><th>p-value</th></tr>
 <tr><td>Model</td><td>2</td><td>166.387</td><td>83.1935</td><td>16.0089</td><td>0.000189984</td></tr>
 <tr><td>Error</td><td>15</td><td>77.9505</td><td>5.1967</td></tr>
@@ -29,3 +29,14 @@ A classical way to accomplish this task is to use ANOVA. An ANOVA table for the 
 <tr><td>Group 3</td><td>9.90492</td></tr>
 </table>
 
+From which one may conclude - since the p-value is very small - that the null hypothesis "all means are equal" can be rejected.
+
+A Declarative Statistics model for ANOVA can be found in class [ANOVA.java](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/anova/ANOVA.java). 
+
+Testing specific hypotheses investigating relations among these mean values, e.g. "mean of group 1 is different than mean fo group 2," requires specific ad-hoc testing techniques (e.g. Tukey test) in ANOVA.
+
+In Declarative Statistics, however, this analysis can be performed in a seamless way. Below we illustrate a Declarative Statistics model for comparing, as in ANOVA, means of different groups of observations.
+
+![Declarative Statistics model to compare group means](https://gwr3n.github.io/syat-choco/img/Hotelling.jpeg)
+
+This model is implemented in class [Hotelling.java](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/hotelling/multinormal/Hotelling.java)
