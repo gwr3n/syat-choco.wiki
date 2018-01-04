@@ -23,7 +23,7 @@ Use cases
 * [Nonlinear model fitting](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/modelfit/nonlinear)
 * [Time series modeling](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/modelfit/timeseries)
 * [ANOVA](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/anova)
-* [Multinormal mean vector confidence interval analysis](Multinormal mean vector confidence interval analysis)
+* [Multinormal mean vector confidence interval analysis](Multinormal-mean-vector-confidence-interval-analysis)
 * [Multinomial proportion confidence interval analysis](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/hotelling/multinomial)
 * [Incomplete German Tank Problem](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/kolmogorovsmirnov/IncompleteGermanTankProblem.java)
 * [Inspection scheduling](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/kolmogorovsmirnov/InspectionSchedulingSatisfaction.java)
