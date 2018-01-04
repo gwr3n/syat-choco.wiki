@@ -18,7 +18,7 @@ A classical way to accomplish this task is to use ANOVA. An ANOVA table for the 
 
 <table>
 <tr><td>ANOVA</td></tr>
-<tr><th>DF</th><th>SumOfSq</th><th>MeanSq</th><th>F-Ratio</th><th>p-value</th></tr>
+<tr><th></th><th>DF</th><th>SumOfSq</th><th>MeanSq</th><th>F-Ratio</th><th>p-value</th></tr>
 <tr><td>Model</td><td>2</td><td>166.387</td><td>83.1935</td><td>16.0089</td><td>0.000189984</td></tr>
 <tr><td>Error</td><td>15</td><td>77.9505</td><td>5.1967</td></tr>
 <tr><td>Total</td><td>17</td><td>244.337</td></tr>
