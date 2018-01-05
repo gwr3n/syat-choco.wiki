@@ -4,7 +4,7 @@ Global constraints
 * [bin counts](BIN_COUNTS)
 * [contingency](CONTINGENCY)
 * [matrix inversion](MATRIX_INVERSION)
-* [dot product](DOT_PRODUCT)
+* dot product
 * [mean](MEAN)
 * [variance](VARIANCE)
 * [standard deviation](STANDARD_DEVIATION)
@@ -28,3 +28,4 @@ Use cases
 * [Multinomial proportion confidence interval analysis](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/hotelling/multinomial)
 * [Incomplete German Tank Problem](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/kolmogorovsmirnov/IncompleteGermanTankProblem.java)
 * [Inspection scheduling](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/kolmogorovsmirnov/InspectionSchedulingSatisfaction.java)
+* Principal Component Analysis
