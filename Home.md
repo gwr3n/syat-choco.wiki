@@ -22,7 +22,7 @@ The library ([javadoc](https://gwr3n.github.io/syat-choco/javadoc)) comprises th
 The first package, `org.chocosolver.solver.constraints.nary`, comprises decompositions of the following global constraints: 
 [bincounts](BIN_COUNTS),
 [contingency](CONTINGENCY),
-[matrix](MATRIX),
+[matrix inversion](MATRIX_INVERSION),
 [mean](MEAN),
 [variance](VARIANCE),
 [standard deviation](STANDARD_DEVIATION),
