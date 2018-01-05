@@ -71,4 +71,4 @@ Assuming instead we aim to test the hypothesis "mean of group 2 is equal to mean
 
 ![Restricted set of solutions to the model model to compare group means](https://gwr3n.github.io/syat-choco/img/hotelling_restricted_solution_set.jpeg)
 
-Since the sestricted set of solutions is not empty, the hypothesis cannot be rejected at the prescribed significance level, i.e. 0.1.
+Since the restricted set of solutions is not empty, the hypothesis cannot be rejected at the prescribed significance level, i.e. 0.1.
