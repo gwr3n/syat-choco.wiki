@@ -20,7 +20,7 @@ Statistical constraints
 * [Hotelling t square](Hotelling-t-square)
 
 Use cases
-* [Linear model fitting](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/modelfit/linear)
+* [Linear model fitting](Linear-model-fitting)
 * [Nonlinear model fitting](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/modelfit/nonlinear)
 * [Time series modeling](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/modelfit/timeseries)
 * [ANOVA](https://github.com/gwr3n/syat-choco/tree/master/src/main/java/org/chocosolver/samples/statistical/anova)
