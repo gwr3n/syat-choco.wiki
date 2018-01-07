@@ -57,4 +57,4 @@ A slice of the associated confidence region (for σ fixed to 5) is shown below.
 
 Class [LinearModelFitNormalCIBatch](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/modelfit/linear/normal/LinearModelFitNormalCIBatch.java) can be used to validate nominal coverage probability.
 
-A further example involving Poisson distributed errors in provided in class [TwoLinearModelsFitPoisson](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/modelfit/linear/poisson/TwoLinearModelsFitPoisson.java)
+A further example involving Poisson distributed errors in provided in class [TwoLinearModelsFitPoisson](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/modelfit/linear/poisson/TwoLinearModelsFitPoisson.java).
