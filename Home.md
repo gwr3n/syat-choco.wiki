@@ -2,7 +2,7 @@ Welcome to the syat-choco wiki!
 
 **syāt** is a suite of declarative modelling tools for statistical analysis.
 
-![Declarative Statistics](https://gwr3n.github.io/syat-choco/img/multinormal.png)
+![Declarative Statistics](https://gwr3n.github.io/syat-choco/img/multinormal.jpg)
 
 Global constraints and modeling tools covered in this wiki have been originally introduced in  Rossi et al., "[Declarative Statistics](http://arxiv.org/abs/1708.01829)", 2017.
 
