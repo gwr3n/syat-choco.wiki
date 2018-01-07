@@ -4,7 +4,7 @@ Global constraints
 * [bin counts](BIN_COUNTS)
 * [contingency](CONTINGENCY)
 * [matrix inversion](MATRIX_INVERSION)
-* dot product
+* [dot product](DOT_PRODUCT)
 * [mean](MEAN)
 * [variance](VARIANCE)
 * [standard deviation](STANDARD_DEVIATION)
