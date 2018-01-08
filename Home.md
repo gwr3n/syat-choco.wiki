@@ -23,6 +23,7 @@ The first package, `org.chocosolver.solver.constraints.nary`, comprises decompos
 [bincounts](BIN_COUNTS),
 [contingency](CONTINGENCY),
 [matrix inversion](MATRIX_INVERSION),
+[dot product](DOT_PRODUCT), 
 [mean](MEAN),
 [variance](VARIANCE),
 [standard deviation](STANDARD_DEVIATION),
