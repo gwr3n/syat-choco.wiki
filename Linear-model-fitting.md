@@ -40,7 +40,7 @@ We consider an example with the following random variates
 
 The most likely values of the parameters, obtained with the model in class [LinearModelFitNormal](https://github.com/gwr3n/syat-choco/blob/master/src/main/java/org/chocosolver/samples/statistical/modelfit/linear/normal/LinearModelFitNormal.java) are shown below.
 
-![Linear model fitting most likely parameters](https://gwr3n.github.io/syat-choco/img/linear_model_fitting_most_likely.jpeg)
+![Linear model fitting most likely parameters](https://gwr3n.github.io/syat-choco/img/linear_model_fit_most_likely.jpeg)
 
 The dots represent random variates; the solid line is the model that generated these variates, which we are trying to estimate. The dotted line, is the model obtained via the method of least squares. The dashed line is the model obtained via declarative statistics.
 
